@@ -8,11 +8,30 @@ permalink: /publications
 
 [Google Scholar](https://scholar.google.com/citations?user=G6ema1YAAAAJ&hl=en&oi=ao)<br>
 
-Senior Area Chair: EMNLP'25, ACL Rolling Review. <br>
+Senior Area Chair: EMNLP'26, ACL'26, EMNLP'25, ACL Rolling Review. <br>
 
 Area Chair: ACL Rolling Review.<br>
 
-Reviewer/PC Member: ACL, EMNLP (outstanding '21), NAACL-HLT, EACL, COLING, ICLR, CVPR, ACL Rolling Review, ACM TALLIP, TACL, IEEE T-PAMI.
+Reviewer/PC Member: ACL, EMNLP (outstanding '21), NAACL-HLT, EACL, COLING, ICLR, NeurIPS, CVPR, ICASSP, ACL Rolling Review, ACM TALLIP, TACL, IEEE T-PAMI, IEEE TASLP.
+
+
+**2026**
+
+*Speech-Worthy Alignment for Japanese SpeechLLMs via Direct Preference Optimization*.<br>
+Preprint 2026<br>
+**Mengjie Zhao**, Lianbo Liu, Yusuke Fujita, Hao Shi, Yuan Gao, Roman Koshkin, Yui Sudo
+
+*Streaming Translation and Transcription Through Speech-to-Text Causal Alignment*.<br>
+Preprint 2026<br>
+Roman Koshkin, Jeon Haesung, Lianbo Liu, Hao Shi, **Mengjie Zhao**, Yusuke Fujita, Yui Sudo
+
+*Distilling LLM Semantic Priors into Encoder-Only Multi-Talker ASR with Talker-Count Routing*.<br>
+Preprint 2026<br>
+Hao Shi, Yusuke Fujita, Roman Koshkin, **Mengjie Zhao**, Yuan Gao, Lianbo Liu, Yui Sudo
+
+*High-Rank Structured Modulation for Parameter-Efficient Fine-Tuning*.<br>
+Preprint 2026<br>
+Yongkang Liu, Xing Li, **Mengjie Zhao**, Shanru Zhang, Zijing Wang, Qian Li, Shi Feng, Feiliang Ren, Daling Wang, Hinrich Schütze
 
 
 **2025**
@@ -41,6 +60,9 @@ Zhuoyuan Mao, **Mengjie Zhao**, Qiyu Wu, Zhi Zhong, Wei-Hsiang Liao, Hiromi Waka
 **EMNLP** 2025 <br>
 Zhuoyuan Mao, **Mengjie Zhao**, Qiyu Wu, Hiromi Wakaki, Yuki Mitsufuji
 
+*Conversation Context-aware Direct Preference Optimization for Style-Controlled Speech Synthesis*.<br>
+**APSIPA-ASC** 2025 <br>
+Atsushi Kojima, Yusuke Fujita, Hao Shi, Tomoya Mizumoto, **Mengjie Zhao**, Yui Sudo
 
 **2024**
 
