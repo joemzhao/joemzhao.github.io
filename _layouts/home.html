@@ -1,33 +1,36 @@
 ---
 layout: default
 ---
-
-{% for post in paginator.posts %}
-  <div class="posts-container">
-    <h1>
-      <a href="{{ site.github.url }}{{ post.url }}">{{ post.title }}</a>
-    </h1>
-    {% if post.image %}
-      <div class="thumbnail-container">
-        <a href="{{ site.github.url }}{{ post.url }}"><img src="{{ site.github.url }}/assets/img/{{ post.image }}"></a>
-      </div>
-    {% endif %}
-    <p>
-      {{ post.content | strip_html | truncate: 350 }} <a href="{{ site.github.url }}{{ post.url }}">Read more</a>
-      <span class="post-date"><i class="fa fa-calendar" aria-hidden="true"></i> {{ post.date | date_to_string }} - <i class="fa fa-clock-o" aria-hidden="true"></i> {% include read-time.html %}</span>
-    </p>
+<section class="profile" aria-label="About Mengjie Zhao">
+  {% if site.avatar and site.avatar != '' %}
+  <img class="avatar" src="{{ site.avatar | relative_url }}" alt="{{ site.avatar_alt | default: site.title | escape }}" width="180" height="180">
+  {% endif %}
+  <div class="biography">
+    {% capture biography %}{% include biography.md %}{% endcapture %}
+    {{ biography | markdownify }}
   </div>
-{% endfor %}
-<!-- Pagination links -->
-<div class="pagination">
-  {% if paginator.next_page %}
-    <a class="pagination-button pagination-active next" href="{{ site.github.url }}{{ paginator.next_page_path }}">{{ site.data.settings.pagination.previous_page }}</a>
-  {% else %}
-    <span class="pagination-button">{{ site.data.settings.pagination.previous_page }}</span>
+</section>
+<section class="news" aria-labelledby="news-heading">
+  <h2 id="news-heading">News</h2>
+  <ul class="dated-list news-list">
+    {% for post in site.posts limit:5 %}
+    <li>
+      <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%b %Y' }}</time>
+      <div>{{ post.content | markdownify }}</div>
+    </li>
+    {% endfor %}
+  </ul>
+  {% if site.posts.size > 5 %}
+  <details class="older-news">
+    <summary>Older news ({{ site.posts.size | minus: 5 }})</summary>
+    <ul class="dated-list news-list">
+      {% for post in site.posts offset:5 %}
+      <li>
+        <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%b %Y' }}</time>
+        <div>{{ post.content | markdownify }}</div>
+      </li>
+      {% endfor %}
+    </ul>
+  </details>
   {% endif %}
-  {% if paginator.previous_page %}
-    <a class="pagination-button pagination-active" href="{{ site.baseurl }}{{ paginator.previous_page_path }}">{{ site.data.settings.pagination.next_page }}</a>
-  {% else %}
-    <span class="pagination-button">{{ site.data.settings.pagination.next_page }}</span>
-  {% endif %}
-</div>
+</section>

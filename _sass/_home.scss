@@ -1,56 +1,34 @@
-/*
-  Posts
-*/
-
-.posts-container {
-  margin-bottom: 5rem;
-  padding: 0px;
-  list-style: none;
+.profile { display: flow-root; }
+.biography { min-width: 0; }
+.avatar { float: left; width: 180px; height: 180px; margin: 0 2rem .75rem 0; object-fit: cover; }
+.news { margin-top: 2.75rem; }
+.news h2 { padding-bottom: .6rem; border-bottom: 1px solid #e5e5e5; }
+.dated-list { list-style: none; padding: 0; margin: 0; }
+.dated-list li { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 1.25rem; padding: .7rem 0; }
+.dated-list time { color: #707070; font-family: $sans-serif-font-family; font-size: .95rem; padding-top: .15rem; }
+.news-list p { margin: 0; }
+.older-news { margin-top: .75rem; }
+.older-news summary { width: fit-content; cursor: pointer; color: #707070; font-family: $sans-serif-font-family; font-size: .95rem; }
+.older-news summary:hover { color: #225b81; }
+.older-news summary:focus-visible { outline: 2px solid #225b81; outline-offset: 4px; }
+.older-news[open] summary { margin-bottom: .5rem; }
+.writings-list li { border-bottom: 1px solid #e8e8e8; padding: 1rem 0; }
+.writings-list li:first-child { border-top: 1px solid #e8e8e8; }
+.writing-title { text-decoration: none; }
+.writing-title:hover { text-decoration: underline; }
+.writing-summary { color: #707070; font-size: .9rem; margin: .2rem 0 0; }
+.page-intro, .empty-state { color: #707070; }
+.writing-content { max-width: 900px; }
+.writing-header { margin-bottom: 2rem; }
+.writing-header h1 { margin-bottom: .5rem; }
+.prose > :first-child { margin-top: 0; }
+.prose pre { overflow-x: auto; white-space: pre; word-break: normal; overflow-wrap: normal; }
+.back-link { margin-top: 3rem; font-family: $sans-serif-font-family; font-size: 1rem; }
+@media (max-width: 600px) {
+  .avatar { float: none; display: block; width: 140px; height: 140px; margin: 0 0 1.25rem; }
+  .dated-list li { grid-template-columns: 90px minmax(0, 1fr); gap: .75rem; }
+  .dated-list time { font-size: .85rem; }
 }
-
-/*
-  Thumbnail
-*/
-
-.thumbnail-container {
-  max-width: 100%;
-  overflow: hidden;
-  border-radius: 5px;
-  margin-bottom: 25px;
-}
-
-.thumbnail-container img{
-  margin-top: -11.5%;
-  margin-bottom: -11.5%;
-}
-
-/*
-  Pagination
-*/
-
-.pagination {
-  overflow: hidden;
-  font-family: $sans-serif-font-family;
-  text-align: center;
-}
-
-.pagination a {
-  text-decoration: none;
-}
-
-.pagination-button {
-  color: $light-gray-color;
-  border: 1px solid $pagination-button-color;
-  padding: 15px 45px;
-  display: inline-block;
-  font-size: 16px;
-  font-weight: bold;
-}
-
-.pagination-active {
-  color: $link-color;
-}
-
-.pagination-active:hover {
-  background-color: $pagination-button-color;
+@media (max-width: 380px) {
+  .writings-list li { grid-template-columns: 1fr; gap: .15rem; }
 }

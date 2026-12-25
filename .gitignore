@@ -1,1 +1,40 @@
-*.DS_Store
+# Jekyll build output and caches
+/_site/
+/.jekyll-cache/
+/.jekyll-metadata
+/.sass-cache/
+
+# Local Ruby/Bundler dependencies and packaged gems
+/.bundle/
+/vendor/bundle/
+/vendor/cache/
+/*.gem
+
+# Local configuration and environment files
+/_config.local.yml
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Runtime logs and temporary files
+/log/
+/tmp/
+*.log
+
+# Editor settings, swap files, and backups
+/.idea/
+/.vscode/
+*.swp
+*.swo
+*~
+
+# macOS and Windows filesystem metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+Desktop.ini
+
+# Keep Gemfile.lock, source Markdown, images, and example configs versioned.

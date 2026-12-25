@@ -1,8 +1,5 @@
 {% for item in site.data.settings.social %}
   {% assign first_char = item.link | slice: 0 %}
-  {% if first_char == '/' %}
-    <a href="{{ site.baseurl }}{{ item.link }}"><i class="fa fa-{{ item.icon }}" aria-hidden="true"></i></a>
-  {% else %}
-    <a href="{{ item.link }}" target="_blank"><i class="fa fa-{{ item.icon }}" aria-hidden="true"></i></a>
-  {% endif %}
+  {% assign label = item.label | default: item.icon %}
+  <a href="{% if first_char == '/' %}{{ item.link | relative_url }}{% else %}{{ item.link }}{% endif %}" aria-label="{{ label | escape }}" title="{{ label | escape }}"{% if first_char != '/' %} target="_blank" rel="noopener noreferrer"{% endif %}><i class="fa fa-{{ item.icon }}" aria-hidden="true"></i></a>
 {% endfor %}

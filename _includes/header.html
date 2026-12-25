@@ -1,7 +1,6 @@
 <header class="header">
-  <h3 class="header-title">
-    <a href="{{ site.github.url }}/">{{ site.title }}</a>
-    <small class="header-subtitle">{{ site.description }}</small>
-    {% include menu.html %}
-  </h3>
+  {% if page.layout == 'home' %}<h1 class="site-heading">{% endif %}
+  <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+  {% if page.layout == 'home' %}</h1>{% endif %}
+  {% include menu.html %}
 </header>

@@ -1,12 +1,13 @@
 <!doctype html>
-<html>
+<html lang="en">
   {% include head.html %}
   <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <div class="container">
       {% include header.html %}
-      <div class="content-container">
+      <main id="main-content" class="content-container{% if page.layout == 'writing' %} writing-content{% endif %}">
         {{ content }}
-      </div>
+      </main>
       {% include footer.html %}
     </div>
   </body>

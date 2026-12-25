@@ -1,10 +1,15 @@
 <div class="menu">
-  <nav class="menu-content">
+  <nav class="menu-content" aria-label="Main navigation">
     {% for item in site.data.settings.menu %}
-      <a href="{{ site.github.url }}/{{ item.url }}">{{ item.name }}</a>
+      {% if item.source and site.exclude contains item.source %}{% continue %}{% endif %}
+      {% assign active = false %}
+      {% if item.name == 'About' and page.layout == 'home' %}{% assign active = true %}{% endif %}
+      {% if item.name == 'Publications' and page.url contains '/publications' %}{% assign active = true %}{% endif %}
+      {% if item.name == 'Writings' and page.url contains '/writings' %}{% assign active = true %}{% endif %}
+      <a href="{{ item.url | relative_url }}"{% if active %} aria-current="page"{% endif %}>{{ item.name }}</a>
     {% endfor %}
   </nav>
-  <nav class="social-icons">
+  <nav class="social-icons" aria-label="Social links">
     {% include social-icons.html %}
   </nav>
 </div>

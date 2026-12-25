@@ -11,19 +11,53 @@
 #   sort_reverse: true
 
 # jekyll-paginate configuration
-paginate:            5
+# News appears on the homepage; writings use their own collection.
 
 # Build settings
 markdown:            kramdown
 highlighter:         rouge
-permalink:           /:title
+permalink:           /news/:year/:month/:day/:title/
 plugins:             [jekyll-paginate, jekyll-sitemap, jekyll-feed, jekyll-seo-tag]
 
 # Customise atom feed settings (this is where Jekyll-Feed gets configuration information)
 title:		           'Mengjie Zhao'
-description:	       ''
+description:         'Research in multimodal language models, speech, and NLP.'
 author:              '@mzhao'
 
 # RSS 2.0 can be used instead of Atom by uncommenting following two lines
 #feed:
 #  path: rss-feed.xml
+
+url: "https://joemzhao.github.io"
+baseurl: ""
+
+# Optional portrait: add an image to assets/img/ and set its path here.
+avatar: "/assets/img/mountains.jpg"
+avatar_alt: "Temporary avatar: mountain landscape"
+
+collections:
+  writings:
+    output: true
+    permalink: /writings/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: writings
+    values:
+      layout: writing
+
+exclude:
+  - README.md
+  - docs
+  - Gemfile
+  - Gemfile.lock
+  - lagrange.gemspec
+  # Writings is temporarily hidden. Remove these two entries to enable it.
+  - _writings
+  - menu/writings.html
+  # Local-only files should not be copied into the published site.
+  - vendor
+  - log
+  - tmp
+  - _config.local.yml
