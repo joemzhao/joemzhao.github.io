@@ -1,0 +1,174 @@
+# Add publications in newest-first order. Topic IDs are defined in publication_topics.yml.
+- year: 2026
+  title: "Speech-Worthy Alignment for Japanese SpeechLLMs via Direct Preference Optimization"
+  venue: "Preprint 2026"
+  authors: "**Mengjie Zhao**, Lianbo Liu, Yusuke Fujita, Hao Shi, Yuan Gao, Roman Koshkin, Yui Sudo"
+  topics: [speech-audio, multimodal]
+
+- year: 2026
+  title: "Streaming Translation and Transcription Through Speech-to-Text Causal Alignment"
+  venue: "Preprint 2026"
+  authors: "Roman Koshkin, Jeon Haesung, Lianbo Liu, Hao Shi, **Mengjie Zhao**, Yusuke Fujita, Yui Sudo"
+  topics: [speech-audio, multilingual]
+
+- year: 2026
+  title: "Distilling LLM Semantic Priors into Encoder-Only Multi-Talker ASR with Talker-Count Routing"
+  venue: "Preprint 2026"
+  authors: "Hao Shi, Yusuke Fujita, Roman Koshkin, **Mengjie Zhao**, Yuan Gao, Lianbo Liu, Yui Sudo"
+  topics: [speech-audio, efficient-ml]
+
+- year: 2026
+  title: "High-Rank Structured Modulation for Parameter-Efficient Fine-Tuning"
+  venue: "Preprint 2026"
+  authors: "Yongkang Liu, Xing Li, **Mengjie Zhao**, Shanru Zhang, Zijing Wang, Qian Li, Shi Feng, Feiliang Ren, Daling Wang, Hinrich Schütze"
+  topics: [efficient-ml]
+
+- year: 2025
+  title: "GLOV: Guided Large Language Models as Implicit Optimizers for Vision Language Models"
+  venue: "**TMLR 2025**"
+  authors: "Jehanzeb Mirza#, **Mengjie Zhao**, Zhuoyuan Mao, Sivan Doveh, Wei Lin, Paul Gavrikov, Michael Dorkenwald, Shiqi Yang, Saurav Jha, Hiromi Wakaki, Yuki Mitsufuji, Horst Possegger, Rogerio Feris, Leonid Karlinsky, James Glass"
+  topics: [vision, multimodal]
+
+- year: 2025
+  title: "Mining Your Own Secrets: Diffusion Classifier Scores For Continual Personalization Of Text-to-Image Diffusion Models"
+  venue: "**ICLR 2025**"
+  authors: "Saurav Jha, Shiqi Yang, Masato Ishii, **Mengjie Zhao**, Christian Simon, Jehanzeb Mirza, Dong Gong, Lina Yao, Shusuke Takahashi, Yuki Mitsufuji"
+  topics: [vision]
+
+- year: 2025
+  title: "Vinabench: Benchmark for faithful and consistent visual narratives"
+  venue: "**CVPR 2025**"
+  authors: "Silin Gao, Sheryl Mathew, Li Mi, Sepideh Mamooler, **Mengjie Zhao**, Hiromi Wakaki, Yuki Mitsufuji, Syrielle Montariol, Antoine Bosselut"
+  topics: [vision, multimodal]
+
+- year: 2025
+  title: "OKG: On-the-Fly Keyword Generation in Sponsored Search Advertising"
+  venue: "**COLING 2025 Industry Track**"
+  authors: "Zhao Wang, Briti Gangopadhyay, **Mengjie Zhao**, Shingo Takamatsu"
+  topics: [nlp]
+
+- year: 2025
+  title: "Cross-Modal Learning for Music-to-Music-Video Description Generation"
+  venue: "**RepL4NLP-2025**"
+  authors: "Zhuoyuan Mao, **Mengjie Zhao**, Qiyu Wu, Zhi Zhong, Wei-Hsiang Liao, Hiromi Wakaki, Yuki Mitsufuji"
+  topics: [music, multimodal, vision]
+
+- year: 2025
+  title: "Deepresonance: Enhancing multimodal music understanding via music-centric multi-way instruction tuning"
+  venue: "**EMNLP** 2025"
+  authors: "Zhuoyuan Mao, **Mengjie Zhao**, Qiyu Wu, Hiromi Wakaki, Yuki Mitsufuji"
+  topics: [music, multimodal]
+
+- year: 2025
+  title: "Conversation Context-aware Direct Preference Optimization for Style-Controlled Speech Synthesis"
+  venue: "**APSIPA-ASC** 2025"
+  authors: "Atsushi Kojima, Yusuke Fujita, Hao Shi, Tomoya Mizumoto, **Mengjie Zhao**, Yui Sudo"
+  topics: [speech-audio]
+
+- year: 2024
+  title: "OpenMU: Your Swiss Army Knife for Music Understanding"
+  venue: "Preprint 2024"
+  authors: "**Mengjie Zhao**, Zhi Zhong, Zhuoyuan Mao, Shiqi Yang, Wei-Hsiang Liao, Shusuke Takahashi, Hiromi Wakaki, Yuki Mitsufuji"
+  topics: [music, multimodal]
+
+- year: 2024
+  title: "Visual Echoes: A Simple Unified Transformer for Audio-Visual Generation"
+  venue: "Preprint 2024"
+  authors: "Shiqi Yang, Zhi Zhong, **Mengjie Zhao**, Shusuke Takahashi, Masato Ishii, Takashi Shibuya, Yuki Mitsufuji. <br>"
+  topics: [vision, speech-audio, multimodal]
+
+- year: 2024
+  title: "On the Language Encoder of Contrastive Cross-modal Models"
+  venue: "In **ACL 2024 (Findings)**"
+  authors: "**Mengjie Zhao**, Junya Ono, Zhi Zhong, Chieh-Hsin Lai, Yuhta Takida, Naoki Murata, Wei-Hsiang Liao, Takashi Shibuya, Hiromi Wakaki, Yuki Mitsufuji"
+  topics: [nlp, multimodal]
+
+- year: 2024
+  title: "Few-shot Dialogue Strategy Learning for Motivational Interviewing via Inductive Reasoning"
+  venue: "In **ACL 2024 (Findings)**"
+  authors: "Zhouhang Xie, Bodhisattwa Prasad Majumder, **Mengjie Zhao**, Yoshinori Maeda, Keiichi Yamada, Hiromi Wakaki, Julian McAuley"
+  topics: [nlp]
+
+- year: 2024
+  title: "DiffuCOMET: Contextual Commonsense Knowledge Diffusion"
+  venue: "In **ACL 2024**"
+  authors: "Silin Gao, Mete Ismayilzada, **Mengjie Zhao**, Hiromi Wakaki, Yuki Mitsufuji, Antoine Bosselut"
+  topics: [nlp]
+
+- year: 2024
+  title: "Unveiling Code Pre-Trained Models: Investigating Syntax and Semantics Capacities"
+  venue: "In **ACM Transactions on Software Engineering and Methodology**"
+  authors: "Wei Ma, Shangqing Liu, **Mengjie Zhao**, Xiaofei Xie, Wenhan Wang, Qiang Hu, Jie Zhang, Yang Liu"
+  topics: [nlp]
+
+- year: 2023
+  title: "Towards reporting bias in visual-language datasets: bimodal augmentation by decoupling object-attribute association"
+  venue: "Preprint 2023"
+  authors: "Qiyu Wu#, **Mengjie Zhao**, Yutong He, Lang Huang, Junya Ono, Hiromi Wakaki, Yuki Mitsufuji"
+  topics: [vision, multimodal]
+
+- year: 2022
+  title: "LMTurk: Few-Shot Learners as Crowdsourcing Workers"
+  venue: "In **NAACL 2022 (Findings)**"
+  authors: "**Mengjie Zhao**, Fei Mi, Yasheng Wang, Minglei Li, Xin Jiang, Qun Liu, Hinrich Schütze"
+  topics: [nlp]
+
+- year: 2022
+  title: "Modular and Parameter-Efficient Multimodal Fusion with Prompting"
+  venue: "In **ACL 2022 (Findings)**"
+  authors: "Sheng Liang, **Mengjie Zhao**, Hinrich Schütze"
+  topics: [multimodal, efficient-ml]
+
+- year: 2022
+  title: "Using Lexical and Semantic Program Features to form Generic Code Representation"
+  venue: "In **IEEE/ACM MSR 2022**"
+  authors: "Wei Ma*, **Mengjie Zhao**\\*, Ezekiel Soremekun, Qiang Hu, Jie Zhang, Mike Papadakis, Maxime Cordy, Xiaofei Xie, Yves Le Traon"
+  topics: [nlp]
+
+- year: 2021
+  title: "Discrete and Soft Prompting for Multilingual Models"
+  venue: "In **EMNLP 2021**"
+  authors: "**Mengjie Zhao**, Hinrich Schütze"
+  topics: [nlp, multilingual, efficient-ml]
+
+- year: 2021
+  title: "A Closer Look at Few-Shot Crosslingual Transfer: The Choice of Shots Matters"
+  venue: "In **ACL 2021**"
+  authors: "**Mengjie Zhao**\\*, Yi Zhu*, Ehsan Shareghi, Ivan Vulić, Roi Reichart, Anna Korhonen, Hinrich Schütze"
+  topics: [nlp, multilingual]
+
+- year: 2020
+  title: "Masking as an Efficient Alternative to Finetuning for Pretrained Language Models"
+  venue: "In **EMNLP 2020**"
+  authors: "**Mengjie Zhao**\\*, Tao Lin*, Fei Mi, Martin Jaggi, Hinrich Schütze"
+  topics: [nlp, efficient-ml]
+
+- year: 2020
+  title: "Quantifying the Contextualization of Word Representations with Semantic Class Probing"
+  venue: "In **EMNLP 2020 (Findings)**"
+  authors: "**Mengjie Zhao**, Philipp Dufter, Yadollah Yaghoobzadeh, Hinrich Schütze"
+  topics: [nlp]
+
+- year: 2020
+  title: "Continual Learning for Natural Language Generation in Task-oriented Dialog Systems"
+  venue: "In **EMNLP 2020 (Findings)**"
+  authors: "Fei Mi, Liangwei Chen, **Mengjie Zhao**, Minlie Huang, Boi Faltings"
+  topics: [nlp]
+
+- year: 2020
+  title: "Multilingual Embeddings Jointly Induced from Contexts and Concepts: Simple, Strong and Scalable"
+  venue: "In Preprint 2020."
+  authors: "Philipp Dufter, **Mengjie Zhao**, Hinrich Schütze"
+  topics: [nlp, multilingual]
+
+- year: 2019
+  title: "A Multilingual BPE Embedding Space for Universal Sentiment Lexicon Induction"
+  venue: "In **ACL 2019**"
+  authors: "**Mengjie Zhao**, Hinrich Schütze"
+  topics: [nlp, multilingual]
+
+- year: 2018
+  title: "Embedding Learning Through Multilingual Concept Induction"
+  venue: "In **ACL 2018**"
+  authors: "Philipp Dufter, **Mengjie Zhao**, Martin Schmitt, Alexander Fraser, Hinrich Schütze"
+  topics: [nlp, multilingual]

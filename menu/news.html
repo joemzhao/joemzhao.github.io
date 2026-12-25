@@ -1,0 +1,13 @@
+---
+layout: page
+title: News
+permalink: /news/
+---
+<ul class="dated-list news-list">
+  {% for post in site.posts %}
+  <li>
+    <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%b %Y' }}</time>
+    <div>{{ post.content | markdownify }}</div>
+  </li>
+  {% endfor %}
+</ul>

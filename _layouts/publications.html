@@ -1,0 +1,40 @@
+---
+layout: default
+---
+<h1>{{ page.title | escape }}</h1>
+<div class="publications-intro">{{ content }}</div>
+<div class="publication-browser" data-publication-browser>
+  <div class="publication-filters" role="group" aria-label="Filter publications by topic" hidden>
+    <span class="filter-label">Topics</span>
+    <button type="button" class="topic-filter" data-topic-filter="all" aria-pressed="true">All</button>
+    {% for topic in site.data.publication_topics %}
+      {% assign matching = site.data.publications | where_exp: 'paper', 'paper.topics contains topic.id' %}
+      {% if matching.size > 0 %}
+      <button type="button" class="topic-filter" data-topic-filter="{{ topic.id }}" aria-pressed="false">{{ topic.label | escape }}</button>
+      {% endif %}
+    {% endfor %}
+  </div>
+  <p class="publication-count" role="status" aria-live="polite" aria-atomic="true" hidden></p>
+  {% assign years = site.data.publications | group_by: 'year' %}
+  {% for year in years %}
+  <section class="publication-year" aria-labelledby="year-{{ year.name }}">
+    <h2 id="year-{{ year.name }}">{{ year.name }}</h2>
+    {% for paper in year.items %}
+    <article class="publication" data-topics="{{ paper.topics | join: ' ' }}" aria-labelledby="paper-{{ paper.title | slugify }}">
+      <h3 id="paper-{{ paper.title | slugify }}" class="publication-title">{{ paper.title | escape }}.</h3>
+      <div class="publication-meta">
+        <div class="publication-venue">{{ paper.venue | markdownify }}</div>
+        <div class="publication-tags" aria-label="Topics">
+          {% for topic_id in paper.topics %}
+          {% assign topic = site.data.publication_topics | where: 'id', topic_id | first %}
+          <button type="button" class="publication-tag" data-topic-filter="{{ topic.id }}" aria-label="Filter by {{ topic.label | escape }}" aria-pressed="false" disabled>{{ topic.label | escape }}</button>
+          {% endfor %}
+        </div>
+      </div>
+      <div class="publication-authors">{{ paper.authors | markdownify }}</div>
+    </article>
+    {% endfor %}
+  </section>
+  {% endfor %}
+</div>
+<script src="{{ '/assets/js/publications.js' | relative_url }}" defer></script>

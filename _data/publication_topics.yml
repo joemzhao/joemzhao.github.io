@@ -1,0 +1,17 @@
+# Unused topics are omitted from the filter row until a paper uses them.
+- id: nlp
+  label: NLP
+- id: multimodal
+  label: Multimodal
+- id: vision
+  label: Vision
+- id: speech-audio
+  label: Speech & Audio
+- id: music
+  label: Music
+- id: multilingual
+  label: Multilingual
+- id: efficient-ml
+  label: Efficient ML
+- id: agents
+  label: Agents

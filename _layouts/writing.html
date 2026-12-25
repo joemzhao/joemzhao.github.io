@@ -1,0 +1,11 @@
+---
+layout: default
+---
+<article class="writing">
+  <header class="writing-header">
+    <h1>{{ page.title | escape }}</h1>
+    <time class="post-date" datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%B %-d, %Y' }}</time>
+  </header>
+  <div class="prose">{{ content }}</div>
+</article>
+<p class="back-link"><a href="{{ '/writings/' | relative_url }}">← All writings</a></p>

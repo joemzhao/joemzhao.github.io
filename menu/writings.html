@@ -1,0 +1,22 @@
+---
+layout: page
+title: Writings
+permalink: /writings/
+---
+<p class="page-intro">Notes and short passages.</p>
+{% assign writings = site.writings | sort: 'date' | reverse %}
+{% if writings.size > 0 %}
+<ul class="dated-list writings-list">
+  {% for writing in writings %}
+  <li>
+    <time datetime="{{ writing.date | date: '%Y-%m-%d' }}">{{ writing.date | date: '%b %-d, %Y' }}</time>
+    <div>
+      <a class="writing-title" href="{{ writing.url | relative_url }}">{{ writing.title | escape }}</a>
+      {% if writing.description %}<p class="writing-summary">{{ writing.description | escape }}</p>{% endif %}
+    </div>
+  </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p class="empty-state">No writings yet. Check back soon.</p>
+{% endif %}

@@ -1,0 +1,71 @@
+.publication-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .45rem 1.15rem;
+  padding: 1rem 0;
+  margin-top: 1.75rem;
+  border-top: 1px solid #e5e5e5;
+  border-bottom: 1px solid #e5e5e5;
+  font-family: $serif-font-family;
+  font-size: .9em;
+}
+.publication-filters[hidden], .publication-count[hidden], .publication[hidden], .publication-year[hidden] { display: none; }
+.filter-label { color: #707070; }
+.filter-label::after { content: ":"; }
+.topic-filter, .publication-tag {
+  appearance: none;
+  font: inherit;
+  line-height: 1.6;
+  cursor: pointer;
+  color: #505050;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  padding: .1rem 0;
+  text-underline-offset: .22em;
+}
+// Distinct topic hues, shared by the filter row and each paper's text tags.
+[data-topic-filter="nlp"] { color: #1656b8; }
+[data-topic-filter="multimodal"] { color: #7b2cbf; }
+[data-topic-filter="vision"] { color: #237524; }
+[data-topic-filter="speech-audio"] { color: #007b9c; }
+[data-topic-filter="music"] { color: #b44900; }
+[data-topic-filter="multilingual"] { color: #bf263c; }
+[data-topic-filter="efficient-ml"] { color: #806200; }
+[data-topic-filter="agents"] { color: #a90076; }
+.topic-filter:hover, .publication-tag:hover { text-decoration: underline; }
+.topic-filter[aria-pressed="true"], .publication-tag[aria-pressed="true"] {
+  text-decoration-line: underline;
+  text-decoration-thickness: 2px;
+}
+.topic-filter:focus-visible, .publication-tag:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.publication-count { margin: .65rem 0 1.75rem; color: #707070; font-family: $serif-font-family; font-size: .85rem; }
+.publication { margin-bottom: 1.65rem; }
+.publication-title {
+  margin: 0 0 .3rem;
+  font: 700 1.08em/1.45 "PT Sans", Arial, sans-serif;
+  color: #282828;
+}
+.publication-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .8rem; }
+.publication-venue {
+  font-family: $serif-font-family;
+  font-style: italic;
+  font-size: .85em;
+  color: #595959;
+}
+.publication-venue strong { font-weight: 400; }
+.publication-venue p, .publication-authors p { margin: 0; }
+.publication-authors {
+  margin-top: .15rem;
+  font-family: $serif-font-family;
+  font-size: .95em;
+  line-height: 1.6;
+  color: #666;
+}
+.publication-authors strong { color: #414141; }
+.publication-tags { display: flex; flex-wrap: wrap; gap: .55rem; align-items: baseline; }
+.publication-tag { font-family: $serif-font-family; font-size: .85em; }
+.publication-tag::before { content: "["; }
+.publication-tag::after { content: "]"; }
+.publication-tag:disabled { cursor: default; opacity: 1; }
