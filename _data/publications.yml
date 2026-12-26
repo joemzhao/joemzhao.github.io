@@ -1,27 +1,69 @@
 # Add publications in newest-first order. Topic IDs are defined in publication_topics.yml.
-- year: 2026
-  title: "Speech-Worthy Alignment for Japanese SpeechLLMs via Direct Preference Optimization"
-  venue: "Preprint 2026"
-  authors: "**Mengjie Zhao**, Lianbo Liu, Yusuke Fujita, Hao Shi, Yuan Gao, Roman Koshkin, Yui Sudo"
-  topics: [speech-audio, multimodal]
+- year: 2027
+  title: "TRAM: Enhancing Multimodal Reasoning with Trajectory-Derived Auxiliary Memory"
+  venue: "AAAI 2027 "
+  authors: "Kang Liu, Zijing Wang, Yongkang Liu, **Mengjie Zhao**, Xiaocui Yang, Shi Feng, Yifei Zhang, Daling Wang"
+  topics: [multimodal]
 
-- year: 2026
+- year: 2027
   title: "Streaming Translation and Transcription Through Speech-to-Text Causal Alignment"
-  venue: "Preprint 2026"
+  venue: "EACL 2027 (Findings)"
   authors: "Roman Koshkin, Jeon Haesung, Lianbo Liu, Hao Shi, **Mengjie Zhao**, Yusuke Fujita, Yui Sudo"
   topics: [speech-audio, multilingual]
 
 - year: 2026
-  title: "Distilling LLM Semantic Priors into Encoder-Only Multi-Talker ASR with Talker-Count Routing"
+  title: "Audio Evidence for Verifying Content and Delivery in Speech Summaries"
   venue: "Preprint 2026"
+  authors: "**Mengjie Zhao**, Yuan Gao, Yusuke Fujita"
+  topics: [speech-audio, nlp]
+
+- year: 2026
+  title: "SMoA: Spectrum Modulation Adapter for Parameter-Efficient Fine-Tuning"
+  venue: "NeurIPS 2026"
+  authors: "Yongkang Liu, Xing Li, **Mengjie Zhao**, Shanru Zhang, Zijing Wang, Qian Li, Shi Feng, Feiliang Ren, Daling Wang, Hinrich Schütze"
+  topics: [nlp, efficient-ml]
+
+- year: 2026
+  title: "ChunkFT: Byte-Streamed Optimization for Memory-Efficient Full Fine-Tuning"
+  venue: "NeurIPS 2026"
+  authors: "Yongkang Liu, Zijing Wang, **Mengjie Zhao**, Ercong Nie, Mingyang Wang, Qian Li, Feiliang Ren, Shi Feng, Daling Wang, Hinrich Schütze"
+  topics: [nlp, efficient-ml]
+
+- year: 2026
+  title: "DiM3: Bridging Multilingual and Multimodal Models via Direction- and Magnitude-Aware Merging"
+  venue: "NeurIPS 2026"
+  authors: "Zijing Wang, Mingyang Wang, Ercong Nie, Yongkang Liu, Shi Feng, Mengjie Zhao, Daling Wang, Xiaocui Yang, Hinrich Schütze"
+  topics: [nlp, multilingual, multimodal]
+
+- year: 2026
+  title: "A Target-Centric Survey of Quantization-Aware Training"
+  venue: "EMNLP 2026"
+  authors: "Jiamin Song, **Mengjie Zhao**, Zijing Wang, Yongkang Liu, Qian Li, Shi Feng, Feiliang Ren, Daling Wang, Hinrich Schütze"
+  topics: [nlp, efficient-ml]
+
+- year: 2026
+  title: "Sarashina2.2-TTS: Tackling Kanji Polyphony in Japanese Speech Generation via Data Scaling and Targeted Data Synthesis"
+  venue: "Preprint 2026"
+  authors: "Lianbo Liu, Shiao Zhu, Kai Washizaki, Reo Yoneyama, Haesung Jeon, **Mengjie Zhao**, Yusuke Fujita, Hao Shi, Nao Yoshida, Yuan Gao, Roman Koshkin, Yukiya Hono, Yui Sudo"
+  topics: [speech-audio, multimodal]
+
+- year: 2026
+  title: "Speech-Worthy Alignment for Japanese SpeechLLMs via Direct Preference Optimization"
+  venue: "Interspeech 2026"
+  authors: "**Mengjie Zhao**, Lianbo Liu, Yusuke Fujita, Hao Shi, Yuan Gao, Roman Koshkin, Yui Sudo"
+  topics: [speech-audio, multimodal]
+
+- year: 2026
+  title: "Distilling LLM Semantic Priors into Encoder-Only Multi-Talker ASR with Talker-Count Routing"
+  venue: "Interspeech 2026"
   authors: "Hao Shi, Yusuke Fujita, Roman Koshkin, **Mengjie Zhao**, Yuan Gao, Lianbo Liu, Yui Sudo"
   topics: [speech-audio, efficient-ml]
 
 - year: 2026
-  title: "High-Rank Structured Modulation for Parameter-Efficient Fine-Tuning"
-  venue: "Preprint 2026"
-  authors: "Yongkang Liu, Xing Li, **Mengjie Zhao**, Shanru Zhang, Zijing Wang, Qian Li, Shi Feng, Feiliang Ren, Daling Wang, Hinrich Schütze"
-  topics: [efficient-ml]
+  title: "Robust-U1: Can MLLMs Self-Recover Corrupted Visual Content for Robust Understanding?"
+  venue: "ICML 2026"
+  authors: "Jiaqi Tang, Jianmin Chen, Youyang Zhai, Wei Wei, Runtao Liu, **Mengjie Zhao**, Xiangyu Wu, Qingfa Xiao, Qifeng Chen"
+  topics: [multimodal]
 
 - year: 2025
   title: "GLOV: Guided Large Language Models as Implicit Optimizers for Vision Language Models"

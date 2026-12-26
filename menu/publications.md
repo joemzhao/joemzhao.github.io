@@ -10,6 +10,6 @@ permalink: /publications
 
 Senior Area Chair: EMNLP'26, ACL'26, EMNLP'25, ACL Rolling Review. <br>
 
-Area Chair: ACL Rolling Review.<br>
+Area Chair: ACL Rolling Review, NAACL-HLT, EACL. <br>
 
-Reviewer/PC Member: ACL, EMNLP (outstanding '21), NAACL-HLT, EACL, COLING, ICLR, NeurIPS, CVPR, ICASSP, ACL Rolling Review, ACM TALLIP, TACL, IEEE T-PAMI, IEEE TASLP.
+Reviewer/PC Member: ACL, EMNLP (outstanding '21), NAACL-HLT, EACL, COLING, ICLR, ICML, NeurIPS, CVPR, ICASSP, ACL Rolling Review, ACM TALLIP, TACL, IEEE T-PAMI, IEEE TASLP.
